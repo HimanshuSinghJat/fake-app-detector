@@ -18,7 +18,7 @@ logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(name)s - %(level
 logger = logging.getLogger(__name__)
 
 # Configuration
-app.config['MAX_CONTENT_LENGTH'] = 100 * 1024 * 1024  # 100 MB max upload limit
+app.config['MAX_CONTENT_LENGTH'] = 500 * 1024 * 1024  # 100 MB max upload limit
 PORT = int(os.environ.get('PORT', 5000))
 
 
