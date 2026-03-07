@@ -20,7 +20,7 @@ logger = logging.getLogger(__name__)
 
 # Configuration
 # Increase upload limit to 150MB
-app.config['MAX_CONTENT_LENGTH'] = 150 * 1024 * 1024  
+app.config['MAX_CONTENT_LENGTH'] = 500 * 1024 * 1024  
 app.config['UPLOAD_FOLDER'] = 'uploads'
 PORT = int(os.environ.get('PORT', 5000))
 
